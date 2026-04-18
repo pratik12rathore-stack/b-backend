@@ -1,0 +1,47 @@
+
+// import express from 'express';
+// import cors from 'cors';
+// import connectDB from './DB/database.js';
+
+// import userRouter from './Routes/userRoutes.js';
+
+
+// import dotenv from 'dotenv';
+
+// dotenv.config()
+
+// const app = express();
+
+// app.use(cors());
+// // parsing in body 
+// app.use(express.json());
+// app.use(express.urlencoded({extended:true}))
+
+// // data base connection
+
+// await connectDB()
+   
+// app.get("/",(req,res)=>{
+//     res.send("server is running")
+// })
+ 
+
+
+
+// app.use("/api/user",userRouter)
+
+// app.post("/" ,(req,res)   => {
+//     res.send('POST request us is running');
+// });
+
+
+// app.get("/about" , (req , res)  => {
+// res.send("about page");
+// })
+
+
+
+// let port = 8080;
+// app.listen(port,() =>{
+// console.log("server is running on this port ,",port )
+// })                                                                   
